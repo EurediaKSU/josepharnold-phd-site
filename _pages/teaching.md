@@ -34,7 +34,7 @@ Responsibilities include:
 ### Adjunct Instructor of Computer Science
 
 **Young Harris College**  
-**Incoming appointment — beginning January 2028**
+**Incoming appointment — beginning January 2027**
 
 Will teach undergraduate Computer Science courses, connecting foundational computing concepts with practical examples drawn from more than 30 years of technology industry experience.
 
